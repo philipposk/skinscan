@@ -20,7 +20,7 @@ export default function LegalPage() {
         What this is, and what it is not
       </h1>
       <p style={{ ...S, fontSize: "1.02rem" }}>
-        Last updated 29 August 2026. Written in plain language on purpose — if you cannot understand
+        Last updated 1 December 2026. Written in plain language on purpose — if you cannot understand
         what a health app does with your data, the consent you gave it is not worth much.
       </p>
 
@@ -168,12 +168,17 @@ export default function LegalPage() {
 
       <h2 style={H}>Contact</h2>
       <p style={S}>
+        SkinScan is provided by 6x7, CVR 46919505, Lykkens Minde 44, 2860 Søborg, Denmark, which runs
+        the app and is responsible for your data.
+      </p>
+      <p style={S}>
         Questions, data requests, or a complaint about a review:{" "}
         <a href="mailto:hello@6x7.gr" style={{ color: "var(--brand)" }}>
           hello@6x7.gr
         </a>
-        . If you are in Greece and unhappy with how your data was handled, you can complain to the
-        Hellenic Data Protection Authority (dpa.gr).
+        . If you are unhappy with how your data was handled, you can complain to the Danish Data
+        Protection Agency (Datatilsynet, datatilsynet.dk) or to the authority where you live, for
+        example the Hellenic Data Protection Authority (dpa.gr) in Greece.
       </p>
     </main>
   );
